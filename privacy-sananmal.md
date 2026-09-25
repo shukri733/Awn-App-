@@ -1,1 +1,34 @@
-# Privacy Policy [["We" or "I", or Website or App name]] takes your privacy seriously. To better protect your privacy [["we" or "I"]] provide this privacy policy notice explaining the way your personal information is collected and used. ## Collection of Routine Information This [["website" or "app"]] track basic information about their [["visitors" or "users"]]. This information includes, but is not limited to, IP addresses, [["browser" or "app"]] details, timestamps and referring pages. None of this information can personally identify specific [["visitors" or "user"]] to this [["website" or "app"]]. The information is tracked for routine administration and maintenance purposes. ## Cookies Where necessary, this [["website" or "app"]] uses cookies to store information about a visitor’s preferences and history in order to better serve the [["visitor" or "user"]] and/or present the [["visitor" or "user"]] with customized content. ## Advertisement and Other Third Parties Advertising partners and other third parties may use cookies, scripts and/or web beacons to track [["visitors" or "user"]] activities on this [["website" or "app"]] in order to display advertisements and other useful information. Such tracking is done directly by the third parties through their own servers and is subject to their own privacy policies. This [["website" or "app"]] has no access or control over these cookies, scripts and/or web beacons that may be used by third parties. Learn how to [opt out of Google’s cookie usage](http://www.google.com/privacy_ads.html). ## Links to Third Party Websites [["We" or "I"]] have included links on this [["website" or "app"]] for your use and reference. [["We" or "I"]] are not responsible for the privacy policies on these websites. You should be aware that the privacy policies of these websites may differ from [["our" or "my"]] own. ## Security The security of your personal information is important to [["us" or "me"]], but remember that no method of transmission over the Internet, or method of electronic storage, is 100% secure. While [["we" or "I"]] strive to use commercially acceptable means to protect your personal information, [["we" or "I"]] cannot guarantee its absolute security. ## Changes To This Privacy Policy This Privacy Policy is effective as of [[Date]] and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page. [["We" or "I"]] reserve the right to update or change [["our" or "my"]] Privacy Policy at any time and you should check this Privacy Policy periodically. If [["we" or "I"]] make any material changes to this Privacy Policy, [["we" or "I"]] will notify you either through the email address you have provided [["us" or "me"]], or by placing a prominent notice on [["our" or "my"]] [["website" or "app"]]. ## Contact Information For any questions or concerns regarding the privacy policy, please send [["us" or "me"]] an email to [[Contact Email Address]].
+# Privacy Policy for سند مال
+
+Privacy Policy for سند مال
+Effective Date: September 25, 2026
+
+سند مال ("We", "Our", or "App") takes your privacy very seriously. To better protect your privacy, we provide this Privacy Policy notice explaining the way your personal information is collected, used, and protected when you use our mobile application.
+
+1. Collection of Information
+The App may collect basic information required for its core functionality, routine administration, and security. This information includes, but is not limited to:
+- Device details, IP addresses, and operating system version.
+- Log files, timestamps, and usage diagnostics for performance improvement.
+
+None of this information is used to directly track or identify users outside the scope of delivering and securing the services provided by سند مال.
+
+2. Data Usage and Security
+We value your trust in providing us with your information. We implement commercially reasonable technical and organizational security measures to protect your personal data from unauthorized access, alteration, disclosure, or destruction. However, please remember that no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee its absolute security.
+
+3. Third-Party Services and Analytics
+The App may utilize third-party services (such as Google Play Services, Firebase Analytics, or notification providers) that may collect information used to identify your device or deliver push notifications. 
+
+These third parties operate under their own privacy policies. سند مال has no direct control over or access to the data collected independently by these third-party services. We encourage you to review the privacy policies of any third-party providers integrated with the app.
+
+4. Third-Party Links
+سند مال may contain links to external websites or services for your convenience and reference. We are not responsible for the privacy practices, content, or policies of these external sites. We advise you to read the privacy policy of every site you visit.
+
+5. Children's Privacy
+Our App does not knowingly collect personal identifiable information from children under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we can take the necessary actions.
+
+6. Changes to This Privacy Policy
+This Privacy Policy is effective as of September 25, 2026, and will remain in effect except with respect to any changes in its provisions in the future. We reserve the right to update or change our Privacy Policy at any time. Any changes will be effective immediately upon posting the updated policy on this page or notifying users through the App.
+
+7. Contact Us
+If you have any questions, feedback, or concerns regarding this Privacy Policy or your data, please contact us by email at:
+[[shukri733822@gmail.com]]
